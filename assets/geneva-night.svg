@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="376" viewBox="0 0 1200 376" role="img" aria-label="Evan Schleret — Geneva, Switzerland">
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".45">
+      <stop offset=".39" stop-color="#0a192d"/><stop offset="1" stop-color="#243c5c"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1200" height="376" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1200v376H0z"/>
+    <circle fill="#ffc184" cx="1025" cy="139" r="92"/>
+    <circle cx="995" cy="109" r="76" fill="#213754"/>
+    <g fill="#ffdfb3"><path d="M605 111l28-46 42 13 46-46 52 21" fill="none" stroke="#bc9676" stroke-dasharray="4 5"/><circle cx="605" cy="111" r="3.5"/><circle cx="633" cy="65" r="3.5"/><circle cx="675" cy="78" r="3.5"/><circle cx="721" cy="32" r="3.5"/><circle cx="773" cy="53" r="3.5"/><circle cx="934" cy="30" r="2.1"/><circle cx="829" cy="62" r="2.1"/><circle cx="711" cy="121" r="2.1"/><circle cx="1145" cy="51" r="2.1"/><circle cx="974" cy="93" r="2.1"/><circle cx="569" cy="35" r="2.1"/><circle cx="887" cy="27" r="2.1"/><circle cx="1080" cy="26" r="2.1"/><circle cx="520" cy="76" r="2.1"/><circle cx="589" cy="171" r="2.1"/><circle cx="1095" cy="88" r="2.1"/></g>
+    <path fill="#344a69" d="M450 300l130-95 65 20 112-80 62 46 106-80 69 54 49-30 63 50 94-64v210H450Z"/>
+    <path fill="#7897ad" d="M868 154l57-43 57 45-48-20-23 15 5-14zm-168 32 57-41 44 33-48-14-14 20 2-15zm298-24 45-27 46 37-45-20-11 11 2-11z"/>
+    <path fill="#213751" d="M410 309l216-77 96 13 87-24 63 18 140-58 94 40 94-40v141H410Z"/>
+    <path fill="#081526" d="M442 306l135-39h20v-22h26v9h18v-34l9-41 9 41v34l15-9 17 9v17h17v-10h26v18h34v-7h38v-4h158v-15h31v-13h34v-15h19v-29l8-32 7 32v29h14v28h36v-11h18v-19h23v15h26v-42h30v140H442Z"/>
+    <path stroke="#ffcd91" stroke-width="4" stroke-dasharray="4 9 8 12 4 12" d="M596 265h80m292 0h232m-173-27h39m53 16h76"/>
+    <path fill="#153251" d="M407 289h793v87H407Z"/>
+    <path fill="#fff6e5" d="M829 289Q830 92 815 76Q798 59 746 147Q794 35 823 67Q854 101 841 289Z"/>
+    <path fill="none" stroke="#fff6e5" stroke-width="4" stroke-linecap="round" d="M827 102q-10-54-42 37m23-40q-22 22-28 74m50-97q20 25 20 80m-44 141h58m-45 10h25m-34 10h48m-33 14h16m-22 13h17"/>
+    <path stroke="#7997b0" stroke-width="4" d="M615 313h78m-40 14h97m292-23h123M700 359h91m105-43h61m-27 38h140m41-29h89"/>
+    <path stroke="#ffcd91" stroke-width="4" d="M688 301h63m-59 40h32m151-41h25m23 43h53m86-27h72m-50 32h98"/>
+    <path fill="#081526" d="M953 313h118l-19 15h-81Z"/>
+    <path fill="#fff1d4" d="M1013 208v99h-54zM1021 238l40 69h-40z"/>
+    <path stroke="#081526" stroke-width="4" d="M1017 207v110"/>
+    <path fill="#0a192d" d="M0 0h465c179 100 24 293 242 376H0Z"/>
+    <g fill="none" stroke="#ffb47a" stroke-width="1.65">
+      <path d="M-100 326C205 432 389 222 731 429"/>
+      <path d="M-100 332C205 430 389 230 731 430.5"/>
+      <path d="M-100 338C205 428 389 238 731 432"/>
+      <path d="M-100 344C205 426 389 246 731 433.5"/>
+      <path d="M-100 350C205 424 389 254 731 435"/>
+      <path d="M-100 356C205 422 389 262 731 436.5"/>
+      <path d="M-100 362C205 420 389 270 731 438"/>
+      <path d="M-100 368C205 418 389 278 731 439.5"/>
+      <path d="M-100 374C205 416 389 286 731 441"/>
+      <path d="M-100 380C205 414 389 294 731 442.5"/>
+      <path d="M-100 386C205 412 389 302 731 444"/>
+      <path d="M-100 392C205 410 389 310 731 445.5"/>
+    </g>
+    <rect x="64" y="43" width="30" height="30" rx="5" fill="#df303b"/>
+    <path fill="#fff" d="M76 48h6v7h7v6h-7v7h-6v-7h-7v-6h7z"/>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#fff0d7">
+      <text x="108" y="68" font-size="28" font-weight="bold">Geneva, Switzerland</text>
+      <text font-size="118" font-weight="bold" letter-spacing="-7"><tspan x="56" y="178">Evan</tspan><tspan x="56" y="274">Schleret<tspan fill="#ffb47a">.</tspan></tspan></text>
+    </g>
+  </g>
+</svg>

@@ -1,52 +1,40 @@
-# Evan Schleret
+<p>
+  <a href="https://evanschleret.ch">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/geneva-night.svg">
+      <img src="./assets/geneva.svg" width="100%" alt="Evan Schleret, Geneva, Switzerland — visit my portfolio">
+    </picture>
+  </a>
+</p>
 
-**Technical Lead — Software & Infrastructure**
-Geneva, Switzerland
+**Technical Lead at WindShape · Software & Infrastructure**
 
-I turn recurring technical friction into clear, maintainable systems.
+I work on software that controls industrial systems. I also build Laravel and Nuxt applications for our customers, distributors and staff, and manage our Ubuntu servers and Ubiquiti network.
 
-I work across application engineering, platform infrastructure, and technical ownership—from data modelling and API design to deployment, production support, networking, and security governance.
+I co-founded **Innovity** and spent nearly five years working with clients, from sketching out their first requirements to supporting their applications in production.
 
-My background also includes nearly five years as the co-founder of a software development and managed IT services company, with end-to-end responsibility for client projects.
+[Portfolio](https://evanschleret.ch) · [Experience](https://evanschleret.ch/experience) · [CV (EN)](https://evanschleret.ch/cv/Evan_Schleret_en.pdf) · [CV (FR)](https://evanschleret.ch/cv/Evan_Schleret_fr.pdf) · [Email](mailto:hello@evanschleret.ch)
 
-## What I work with
+## Open source
 
-**Application engineering**
-PHP, Laravel, Nuxt, Vue, TypeScript, REST APIs, MySQL, Tailwind CSS
+I build tools for Laravel and Nuxt. One problem I keep coming back to is how to change a field in PHP without having to update the same definition by hand in TypeScript.
 
-**Platforms and infrastructure**
-Linux, Docker, Proxmox, networking, CI/CD, monitoring, production operations
+<p>
+  <a href="https://evanschleret.ch/oss/packages/formforge#demo"><img src="./assets/formforge.svg" width="32%" alt="Try FormForge"></a>
+  <a href="https://evanschleret.ch/oss/packages/laravel-typebridge#demo"><img src="./assets/laravel-typebridge.svg" width="32%" alt="Try Laravel TypeBridge"></a>
+  <a href="https://evanschleret.ch/oss/packages/nuxt-ui-calendar#demo"><img src="./assets/nuxt-ui-calendar.svg" width="32%" alt="Try Nuxt UI Calendar"></a>
+</p>
 
-**Technical practices**
-Architecture, API design, automation, testing, documentation, technical coordination
+- **[FormForge](https://github.com/EvanSchleret/FormForge) + [FormForgeClient](https://github.com/EvanSchleret/FormForgeClient)** — Define a form in Laravel, then render it in Nuxt from the same schema. [Change the rules](https://evanschleret.ch/oss/packages/formforge#demo) or [try the renderer](https://evanschleret.ch/oss/packages/formforgeclient#demo).
+- **[Laravel TypeBridge](https://github.com/EvanSchleret/laravel-typebridge)** — Generate TypeScript types from Laravel API resources. [See how optional and nullable fields differ](https://evanschleret.ch/oss/packages/laravel-typebridge#demo).
+- **[Nuxt UI Calendar](https://github.com/EvanSchleret/nuxt-ui-calendar)** — Add a calendar to a Nuxt app. [Schedule a session](https://evanschleret.ch/oss/packages/nuxt-ui-calendar#demo).
+- **[NotificationCompass](https://github.com/EvanSchleret/NotificationCompass)** — Resolve notification preferences by channel and team. [See which rule wins](https://evanschleret.ch/oss/packages/notificationcompass#demo).
+- **[LaraMJML](https://github.com/EvanSchleret/lara-mjml)** — Write responsive emails in Blade and MJML for Laravel mailables and notifications.
 
-## Selected open-source work
+[Explore all 11 packages →](https://evanschleret.ch/oss/packages)
 
-### [FormForge](https://github.com/EvanSchleret/FormForge)
+## After hours
 
-A deterministic backend form engine for Laravel, with immutable revisions, strict validation, scoped HTTP APIs, exports, automations, and GDPR-oriented retention tools.
+**[Excuses de dev](https://excusesde.dev)** started when my favourite developer joke site went offline. My friends and I wrote the first excuses in French. Now anyone can submit one. [Read the story](https://evanschleret.ch/projects/excuses-de-dev).
 
-### [FormForge Client](https://github.com/EvanSchleret/FormForgeClient)
-
-A Nuxt 4 module and TypeScript client for FormForge, including scoped API routes, composables, and ready-to-use renderer and builder components.
-
-### [LaraMJML](https://github.com/EvanSchleret/lara-mjml)
-
-A Blade-based MJML templating engine for Laravel Mailables and Notifications, compiling MJML into responsive HTML email.
-
-### [Laravel TypeBridge](https://github.com/EvanSchleret/laravel-typebridge)
-
-A focused bridge for turning Laravel resources into deterministic TypeScript types.
-
-## What I value
-
-- Explicit contracts over hidden behaviour
-- Small, focused abstractions over broad frameworks
-- Systems that remain understandable after launch
-- Reliability, observability, and clear ownership
-- Documentation and tests as part of the product
-
-## Elsewhere
-
-- [Website and portfolio](https://evanschleret.ch)
-- [Email](mailto:hello@evanschleret.ch)
+I also hid a game called **Deploy Friday** in [my portfolio](https://evanschleret.ch). Lose all three lives and you’ll have an excuse ready for Monday morning.
